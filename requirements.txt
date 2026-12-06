@@ -1,0 +1,3 @@
+# Desktop AutoTyper & Macro Automation Dependencies
+pynput>=1.7.6
+pygetwindow>=0.0.9

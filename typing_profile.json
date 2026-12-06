@@ -1,0 +1,32 @@
+{
+  "version": "2.0-ai",
+  "generator": "AutoTyper Neural Keystroke Dynamics Model",
+  "global_stats": {
+    "mean_flight_ms": 150.0,
+    "std_flight_ms": 28.0,
+    "mean_dwell_ms": 85.0,
+    "std_dwell_ms": 15.0,
+    "base_wpm": 75.0
+  },
+  "transitions": {
+    "t->h": { "flight_ms": 95.0, "dwell_ms": 80.0 },
+    "h->e": { "flight_ms": 105.0, "dwell_ms": 82.0 },
+    "i->n": { "flight_ms": 98.0, "dwell_ms": 78.0 },
+    "e->r": { "flight_ms": 102.0, "dwell_ms": 80.0 },
+    "a->n": { "flight_ms": 96.0, "dwell_ms": 79.0 },
+    "r->e": { "flight_ms": 100.0, "dwell_ms": 81.0 },
+    "o->n": { "flight_ms": 104.0, "dwell_ms": 83.0 },
+    "a->t": { "flight_ms": 99.0, "dwell_ms": 79.0 },
+    "e->n": { "flight_ms": 101.0, "dwell_ms": 80.0 },
+    "n->d": { "flight_ms": 105.0, "dwell_ms": 82.0 },
+    "t->i": { "flight_ms": 103.0, "dwell_ms": 81.0 },
+    "e->s": { "flight_ms": 106.0, "dwell_ms": 82.0 },
+    "o->r": { "flight_ms": 104.0, "dwell_ms": 80.0 },
+    "t->e": { "flight_ms": 98.0, "dwell_ms": 79.0 },
+    "o->f": { "flight_ms": 100.0, "dwell_ms": 81.0 },
+    ".-> ": { "flight_ms": 320.0, "dwell_ms": 90.0 },
+    ",-> ": { "flight_ms": 240.0, "dwell_ms": 88.0 },
+    "!-> ": { "flight_ms": 340.0, "dwell_ms": 90.0 },
+    "?-> ": { "flight_ms": 350.0, "dwell_ms": 90.0 }
+  }
+}
